@@ -3,6 +3,8 @@ const projects = [
   {
     id: 1,
     title: 'Kasalo.ca',
+    category: 'business',
+    tags: ['HTML', 'CSS', 'JavaScript'],
     description: 'Filipino catering website with menus, party trays, packages, gallery, and inquiry form.',
     externalLink: 'https://kasalo.ca',
     thumbnail: 'assets/images/kasalo-thumb.svg',
@@ -11,6 +13,8 @@ const projects = [
   {
     id: 2,
     title: 'Cater',
+    category: 'business',
+    tags: ['HTML', 'CSS', 'JavaScript'],
     description: 'High-end Filipino catering site focused on refined menus, services, and reservations.',
     externalLink: 'https://zeiky111.github.io/cater/',
     thumbnail: 'assets/images/cater-thumb.svg',
@@ -19,6 +23,8 @@ const projects = [
   {
     id: 3,
     title: 'Cater 2.0',
+    category: 'business',
+    tags: ['HTML', 'CSS', 'JavaScript'],
     description: 'Premium Filipino catering concept with curated menus, elegant storytelling, and luxury event presentation.',
     externalLink: 'https://zeiky111.github.io/cater/cater2/index.html',
     thumbnail: 'assets/images/cater2-thumb.svg',
@@ -27,6 +33,8 @@ const projects = [
   {
     id: 4,
     title: 'Resort Website',
+    category: 'business',
+    tags: ['HTML', 'CSS', 'JavaScript'],
     description: 'Resort and hospitality website with booking-focused presentation and room showcase.',
     externalLink: 'https://zeiky111.github.io/resort/',
     thumbnail: 'assets/images/resort-thumb.svg',
@@ -35,6 +43,8 @@ const projects = [
   {
     id: 5,
     title: 'Resort 2.0',
+    category: 'business',
+    tags: ['HTML', 'CSS', 'JavaScript'],
     description: 'Refined resort website with cleaner structure, smoother navigation, and stronger mobile responsiveness.',
     externalLink: 'https://zeiky111.github.io/resort/resort2/index.html',
     thumbnail: 'assets/images/resort2-thumb.svg',
@@ -43,6 +53,8 @@ const projects = [
   {
     id: 6,
     title: 'Travel Portal',
+    category: 'business',
+    tags: ['HTML', 'CSS', 'JavaScript'],
     description: 'Travel website for destination discovery, package browsing, and trip-planning flow.',
     externalLink: 'https://zeiky111.github.io/travel/public/index.html',
     thumbnail: 'assets/images/travel-thumb.svg',
@@ -51,6 +63,8 @@ const projects = [
   {
     id: 7,
     title: 'Coffee Hub',
+    category: 'system',
+    tags: ['Django', 'Python', 'POS'],
     description: 'Multi-page coffee shop system with landing page, QR menu, POS, kitchen, and admin tools.',
     externalLink: 'https://zeiky111.github.io/coffee/',
     thumbnail: 'assets/images/coffee-thumb.svg',
@@ -59,6 +73,8 @@ const projects = [
   {
     id: 8,
     title: 'Rev – Real Estate Broker',
+    category: 'business',
+    tags: ['HTML', 'CSS', 'JavaScript'],
     description: 'Professional real estate website for residential, commercial, and investment property services in Las Vegas.',
     externalLink: 'https://zeiky111.github.io/rev/',
     thumbnail: 'assets/images/rev-thumb.svg',
@@ -67,6 +83,8 @@ const projects = [
   {
     id: 9,
     title: 'Shop',
+    category: 'ecommerce',
+    tags: ['HTML', 'CSS', 'JavaScript'],
     description: 'E-commerce platform with product browsing, shopping cart, and checkout flow.',
     externalLink: 'https://zeiky111.github.io/shop/',
     thumbnail: 'assets/images/shop-thumb.svg',
