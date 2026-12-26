@@ -89,5 +89,24 @@ const projects = [
     externalLink: 'https://zeiky111.github.io/shop/',
     thumbnail: 'assets/images/shop-thumb.svg',
     caseStudy: 'An e-commerce platform designed for product discovery and purchase. Features include product catalog browsing, shopping cart management, and a streamlined checkout experience.'
+  },
+  {
+    id: 10,
+    title: 'Kumpas',
+    category: 'system',
+    tags: ['HTML', 'CSS', 'JavaScript'],
+    description: 'Sign language learning platform with a secure login and account access.',
+    externalLink: 'https://kumpass-frontend.onrender.com/login.html',
+    thumbnail: 'assets/images/kumpas-thumb.svg',
+    caseStudy: 'A sign language learning platform for KUMPAS. The project features a welcome login page with email or username sign-in, password access, forgot-password recovery, and sign-up entry for new learners, all designed to get users into their learning journey quickly.'
+  },
+  {
+    id: 11,
+    title: 'Invoice Generator',
+    category: 'system',
+    tags: ['Google Sheets', 'Google Docs', 'Apps Script', 'Automation'],
+    description: 'Automation that turns a spreadsheet row into a PDF invoice and emails it to the client.',
+    thumbnail: 'assets/images/invoice-thumb.svg',
+    caseStudy: 'A workflow automation built with Google Sheets, Google Docs, and Google Apps Script. Each row in the invoice sheet is validated, filled into a Docs template, exported as a PDF, saved to Drive, and emailed to the client. The row then records the PDF link, the sent time, and its status, and any error is shown on the row so it can be fixed and retried. Optional 15-minute auto-send removes manual invoicing steps.'
   }
 ];
